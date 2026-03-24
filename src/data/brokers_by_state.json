@@ -1,0 +1,177 @@
+{
+  "Alabama": [
+    {
+      "name": "ModivCare",
+      "integrated": true,
+      "website": "https://www.modivcare.com/"
+    },
+    {
+      "name": "MTM",
+      "integrated": true,
+      "website": "https://www.mtm-inc.net/"
+    },
+    {
+      "name": "Verida",
+      "integrated": true,
+      "website": "https://verida.com/"
+    },
+    {
+      "name": "Alivi Health",
+      "integrated": true,
+      "website": "https://alivi.com/"
+    }
+  ],
+  "Alaska": [
+    {
+      "name": "ModivCare",
+      "integrated": true,
+      "website": "https://www.modivcare.com/"
+    }
+  ],
+  "Arizona": [
+    {
+      "name": "ModivCare",
+      "integrated": true,
+      "website": "https://www.modivcare.com/"
+    },
+    {
+      "name": "MTM",
+      "integrated": true,
+      "website": "https://www.mtm-inc.net/"
+    },
+    {
+      "name": "Veyo",
+      "integrated": true,
+      "website": "https://www.veyo.com/"
+    },
+    {
+      "name": "Alivi Health",
+      "integrated": true,
+      "website": "https://alivi.com/"
+    }
+  ],
+  "Arkansas": [
+    {
+      "name": "ModivCare",
+      "integrated": true,
+      "website": "https://www.modivcare.com/"
+    },
+    {
+      "name": "MTM",
+      "integrated": true,
+      "website": "https://www.mtm-inc.net/"
+    },
+    {
+      "name": "Verida",
+      "integrated": true,
+      "website": "https://verida.com/"
+    }
+  ],
+  "California": [
+    {
+      "name": "ModivCare",
+      "integrated": true,
+      "website": "https://www.modivcare.com/"
+    },
+    {
+      "name": "MTM",
+      "integrated": true,
+      "website": "https://www.mtm-inc.net/"
+    },
+    {
+      "name": "Veyo",
+      "integrated": true,
+      "website": "https://www.veyo.com/"
+    },
+    {
+      "name": "Alivi Health",
+      "integrated": true,
+      "website": "https://alivi.com/"
+    },
+    {
+      "name": "Call the Car",
+      "integrated": true,
+      "website": "https://callthecar.com/"
+    },
+    {
+      "name": "SafeRide Health",
+      "integrated": true,
+      "website": "https://www.saferidehealth.com/"
+    },
+    {
+      "name": "Kaiser Permanente",
+      "integrated": true,
+      "website": "https://healthy.kaiserpermanente.org/"
+    }
+  ],
+  "Colorado": [
+    {
+      "name": "ModivCare",
+      "integrated": true,
+      "website": "https://www.modivcare.com/"
+    },
+    {
+      "name": "MTM",
+      "integrated": true,
+      "website": "https://www.mtm-inc.net/"
+    }
+  ],
+  "Connecticut": [
+    {
+      "name": "ModivCare",
+      "integrated": true,
+      "website": "https://www.modivcare.com/"
+    },
+    {
+      "name": "MTM",
+      "integrated": true,
+      "website": "https://www.mtm-inc.net/"
+    },
+    {
+      "name": "Veyo",
+      "integrated": true,
+      "website": "https://www.veyo.com/"
+    }
+  ],
+  "Delaware": [
+    {
+      "name": "ModivCare",
+      "integrated": true,
+      "website": "https://www.modivcare.com/"
+    }
+  ],
+  "Florida": [
+    {
+      "name": "ModivCare",
+      "integrated": true,
+      "website": "https://www.modivcare.com/"
+    },
+    {
+      "name": "MTM",
+      "integrated": true,
+      "website": "https://www.mtm-inc.net/"
+    },
+    {
+      "name": "Alivi Health",
+      "integrated": true,
+      "website": "https://alivi.com/"
+    }
+  ],
+  "Georgia": [
+    {
+      "name": "ModivCare",
+      "integrated": true,
+      "website": "https://www.modivcare.com/"
+    },
+    {
+      "name": "MTM",
+      "integrated": true,
+      "website": "https://www.mtm-inc.net/"
+    },
+    {
+      "name": "Verida",
+      "integrated": true,
+      "website": "https://verida.com/"
+    }
+  ]
+}
